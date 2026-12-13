@@ -1,21 +1,21 @@
 
-@define-color base #19120d;
-@define-color mantle #221a14;
-@define-color crust #140d08;
+@define-color base #141318;
+@define-color mantle #1c1b20;
+@define-color crust #0e0d13;
 
-@define-color text #f0dfd6;
-@define-color subtext0 #d6c3b7;
-@define-color subtext1 #e4bfa7;
-@define-color overlay0 #9f8d82;
+@define-color text #e5e1e9;
+@define-color subtext0 #c9c5d0;
+@define-color subtext1 #c9c3dc;
+@define-color overlay0 #938f99;
 
-@define-color surface0 #261e18;
-@define-color surface1 #312822;
+@define-color surface0 #201f25;
+@define-color surface1 #2b292f;
 
-@define-color mauve #c6ca95;
-@define-color lavender #ffb780;
-@define-color blue #c6ca95;
-@define-color teal #ffb780;
-@define-color green #e4bfa7;
-@define-color yellow #464a20;
-@define-color peach #5b412f;
+@define-color mauve #edb8cd;
+@define-color lavender #c9beff;
+@define-color blue #edb8cd;
+@define-color teal #c9beff;
+@define-color green #c9c3dc;
+@define-color yellow #623b4c;
+@define-color peach #484459;
 @define-color red #ffb4ab;

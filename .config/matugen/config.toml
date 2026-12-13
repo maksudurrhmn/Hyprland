@@ -30,3 +30,8 @@ output_path = "~/.config/hypr/hyprlock-colors.conf"
 [templates.hyprland]
 input_path = "~/.config/matugen/templates/hyprland.lua"
 output_path = "~/.config/hypr/modules/matugen-colors.lua"
+
+[templates.kitty]
+input_path = "~/.config/matugen/templates/kitty.conf"
+output_path = "~/.config/kitty/colors.conf"
+post_hook = "pkill -SIGUSR1 kitty"

@@ -16,3 +16,5 @@ Downloads
 .config/mimeapps.list
 .config/autostart
 .config/micro
+.config/autostart
+.config/dconf

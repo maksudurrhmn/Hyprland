@@ -1,4 +1,11 @@
 Downloads
+Documents
+Desktop
+Music
+Projects
+Public
+Templates
+Videos
 .cache
 .local
 .vscode-oss
@@ -19,3 +26,5 @@ Downloads
 .config/autostart
 .config/dconf
 .config/pavucontrol.ini
+.config/user-dirs.dirs
+.config/user-dirs.locale

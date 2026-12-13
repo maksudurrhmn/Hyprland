@@ -39,3 +39,7 @@ post_hook = "pkill -SIGUSR1 kitty"
 [templates.gtk]
 input_path = "~/.config/matugen/templates/gtk.css"
 output_path = "~/.config/gtk-3.0/gtk.css"
+
+[templates.qt6]
+input_path = "~/.config/matugen/templates/qt6.conf"
+output_path = "~/.config/qt6ct/colors/matugen.conf"

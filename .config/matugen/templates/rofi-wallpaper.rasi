@@ -1,12 +1,12 @@
 
 * {
-    bg:       {{colors.background.dark.hex}};
-    mantle:   {{colors.surface_container_low.dark.hex}};
-    text:     {{colors.on_surface.dark.hex}};
-    subtext:  {{colors.on_surface_variant.dark.hex}};
-    surface:  {{colors.surface_container.dark.hex}};
-    mauve:    {{colors.primary.dark.hex}};
-    overlay:  {{colors.outline.dark.hex}};
+    bg:       {{colors.background.default.hex}};
+    mantle:   {{colors.surface_container_low.default.hex}};
+    text:     {{colors.on_surface.default.hex}};
+    subtext:  {{colors.on_surface_variant.default.hex}};
+    surface:  {{colors.surface_container.default.hex}};
+    mauve:    {{colors.primary.default.hex}};
+    overlay:  {{colors.outline.default.hex}};
 
     background-color: transparent;
     text-color: @text;

@@ -1,0 +1,38 @@
+
+#!/usr/bin/env bash
+set -euo pipefail
+
+MODE="${1:-}"
+
+if [[ "$MODE" != "dark" && "$MODE" != "light" ]]; then
+    echo "Usage: set-mode [dark|light]"
+    exit 1
+fi
+
+WALLPAPER="$HOME/.config/hyprlock/wallpapers/lockscreen.jpg"
+MODE_FILE="$HOME/.config/matugen/mode"
+
+if [[ ! -f "$WALLPAPER" ]]; then
+    echo "Current wallpaper not found: $WALLPAPER"
+    exit 1
+fi
+
+# Generate colors from the current wallpaper
+matugen image --mode "$MODE" --source-color-index 0 "$WALLPAPER"
+
+# Save the selected mode
+printf '%s\n' "$MODE" > "$MODE_FILE"
+
+# Update GTK preference
+if command -v gsettings >/dev/null 2>&1; then
+    if [[ "$MODE" == "dark" ]]; then
+        gsettings set org.gnome.desktop.interface color-scheme prefer-dark
+    else
+        gsettings set org.gnome.desktop.interface color-scheme prefer-light
+    fi
+fi
+
+# Reload Hyprland
+hyprctl reload
+
+echo "Switched to $MODE mode."

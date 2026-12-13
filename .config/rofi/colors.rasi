@@ -1,23 +1,23 @@
 * {
-    base: #19120d;
-    mantle: #221a14;
-    crust: #140d08;
+    base: #121318;
+    mantle: #1a1b21;
+    crust: #0d0e13;
 
-    text: #f0dfd6;
-    subtext0: #d6c3b7;
-    subtext1: #e4bfa7;
-    overlay0: #9f8d82;
+    text: #e3e1e9;
+    subtext0: #c6c5d0;
+    subtext1: #c2c5dd;
+    overlay0: #90909a;
 
-    surface0: #261e18;
-    surface1: #312822;
-    surface2: #3c332d;
+    surface0: #1e1f25;
+    surface1: #292a2f;
+    surface2: #34343a;
 
-    mauve: #c6ca95;
-    lavender: #ffb780;
-    blue: #c6ca95;
-    teal: #ffb780;
-    green: #e4bfa7;
-    yellow: #464a20;
-    peach: #5b412f;
+    mauve: #e3bada;
+    lavender: #b7c4ff;
+    blue: #e3bada;
+    teal: #b7c4ff;
+    green: #c2c5dd;
+    yellow: #5b3d57;
+    peach: #424659;
     red: #ffb4ab;
 }

@@ -20,6 +20,9 @@ fi
 # Generate colors from the current wallpaper
 matugen image --mode "$MODE" --source-color-index 0 "$WALLPAPER"
 
+# Update Papirus folder icons using the generated palette
+python3 -u "$HOME/.config/matugen/scripts/update-folder-color"
+
 # Save the selected mode
 printf '%s\n' "$MODE" > "$MODE_FILE"
 

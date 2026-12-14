@@ -16,6 +16,7 @@ Videos
 .viminfo
 .zshrc
 .gitconfig
+.gnupg
 .bash_history
 .config/VSCodium
 .config/mozilla

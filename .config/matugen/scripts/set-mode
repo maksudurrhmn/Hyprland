@@ -26,12 +26,23 @@ python3 -u "$HOME/.config/matugen/scripts/update-folder-color"
 # Save the selected mode
 printf '%s\n' "$MODE" > "$MODE_FILE"
 
-# Update GTK preference
+# Update GTK preferences
 if command -v gsettings >/dev/null 2>&1; then
     if [[ "$MODE" == "dark" ]]; then
         gsettings set org.gnome.desktop.interface color-scheme prefer-dark
     else
         gsettings set org.gnome.desktop.interface color-scheme prefer-light
+    fi
+fi
+
+# Update GTK3 legacy dark preference
+GTK3_SETTINGS="$HOME/.config/gtk-3.0/settings.ini"
+
+if [[ -f "$GTK3_SETTINGS" ]]; then
+    if [[ "$MODE" == "dark" ]]; then
+        sed -i 's/^gtk-application-prefer-dark-theme=.*/gtk-application-prefer-dark-theme=1/' "$GTK3_SETTINGS"
+    else
+        sed -i 's/^gtk-application-prefer-dark-theme=.*/gtk-application-prefer-dark-theme=0/' "$GTK3_SETTINGS"
     fi
 fi
 

@@ -1,12 +1,12 @@
 
 * {
-    bg:       #141318;
-    mantle:   #1c1b20;
-    text:     #e6e1e9;
-    subtext:  #cac4cf;
-    surface:  #201f24;
-    mauve:    #cdbdff;
-    overlay:  #938f99;
+    bg:       #19120d;
+    mantle:   #221a14;
+    text:     #f0dfd6;
+    subtext:  #d6c3b7;
+    surface:  #261e18;
+    mauve:    #ffb780;
+    overlay:  #9f8d82;
 
     background-color: transparent;
     text-color: @text;

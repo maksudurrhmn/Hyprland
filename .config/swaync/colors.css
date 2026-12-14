@@ -1,13 +1,13 @@
 
-@define-color base #141318;
-@define-color surface #201f24;
-@define-color overlay #938f99;
+@define-color base #19120d;
+@define-color surface #261e18;
+@define-color overlay #9f8d82;
 
-@define-color text #e6e1e9;
-@define-color subtext #cac4cf;
-@define-color subtext1 #141318;
+@define-color text #f0dfd6;
+@define-color subtext #d6c3b7;
+@define-color subtext1 #19120d;
 
-@define-color accent #cdbdff;
-@define-color peach #eeb8ca;
-@define-color green #cbc3dc;
+@define-color accent #ffb780;
+@define-color peach #c6ca95;
+@define-color green #e4bfa7;
 @define-color red #ffb4ab;

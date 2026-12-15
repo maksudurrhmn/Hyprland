@@ -7,7 +7,7 @@ configuration {
 
 * {
     background-color: transparent;
-    text-color: @text;
+    text-color: @on-surface;
     margin: 0px;
     padding: 0px;
     spacing: 0px;
@@ -16,9 +16,9 @@ configuration {
 window {
     location: center;
     width: 900px;
-    background-color: @bg;
+    background-color: @background;
     border: 2px;
-    border-color: @mauve;
+    border-color: @primary;
     border-radius: 18px;
     padding: 12px;
 }
@@ -29,19 +29,19 @@ mainbox {
 }
 
 inputbar {
-    background-color: @mantle;
+    background-color: @surface-container-low;
     border-radius: 12px;
     padding: 12px 16px;
     children: [ prompt, entry ];
 }
 
 prompt {
-    text-color: @mauve;
+    text-color: @primary;
 }
 
 entry {
     placeholder: "Search wallpapers...";
-    placeholder-color: @overlay;
+    placeholder-color: @outline;
 }
 
 listview {
@@ -64,8 +64,8 @@ element normal.normal {
 }
 
 element selected.normal {
-    background-color: @surface;
-    text-color: @mauve;
+    background-color: @surface-container;
+    text-color: @primary;
 }
 
 element-icon {

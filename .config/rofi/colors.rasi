@@ -1,23 +1,15 @@
 * {
-    base: #19120d;
-    mantle: #221a14;
-    crust: #140d08;
+    background: #19120d;
+    on-surface: #f0dfd6;
+    on-surface-variant: #d6c3b7;
 
-    text: #f0dfd6;
-    subtext0: #d6c3b7;
-    subtext1: #e4bfa7;
-    overlay0: #9f8d82;
+    surface-container-low: #221a14;
+    surface-container: #261e18;
+    surface-container-high: #312822;
 
-    surface0: #261e18;
-    surface1: #312822;
-    surface2: #3c332d;
-
-    mauve: #c6ca95;
-    lavender: #ffb780;
-    blue: #c6ca95;
-    teal: #ffb780;
-    green: #e4bfa7;
-    yellow: #464a20;
-    peach: #5b412f;
-    red: #ffb4ab;
+    primary: #ffb780;
+    secondary: #e4bfa7;
+    tertiary: #c6ca95;
+    outline: #9f8d82;
+    error: #ffb4ab;
 }

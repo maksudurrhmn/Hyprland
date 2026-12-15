@@ -1,31 +1,30 @@
 /* Catppuccin Mocha — waybar style
  * Clean, minimal, consistent module pills
  */
- @import "colors/colors.css";
-
+@import "colors/colors.css";
 
 * {
-    all: unset;
-    font-family: "JetBrainsMono Nerd Font";
-    font-size: 13px;
+  all: unset;
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 13px;
 }
 
 window#waybar {
-    background-color: @base;
-    border: 1px solid @lavender;
-    border-radius: 10px;
+  background-color: @background;
+  border: 1px solid @primary;
+  border-radius: 10px;
 }
 
 /* ------ tooltip ------ */
 
 tooltip {
-    background-color: @mantle;
-    border: 1px solid @surface0;
-    border-radius: 8px;
+  background-color: @surface_container_low;
+  border: 1px solid @surface_container;
+  border-radius: 8px;
 }
 
-tooltip label { 
-    color: @text;
+tooltip label {
+  color: @on_surface;
 }
 
 /* ---------- shared module pill ---------- */
@@ -39,104 +38,103 @@ tooltip label {
 #memory,
 #disk,
 #tray {
-    color: @text;
-    margin: 0px 8px;
+  color: @on_surface;
+  margin: 0px 8px;
 }
-
 
 /* ---------- workspaces ---------- */
 
 #workspaces {
-    padding: 0px 10px;
-    margin: 0px 8px;
+  padding: 0px 10px;
+  margin: 0px 8px;
 }
 
 #workspaces button {
-    padding: 0px 8px;
-    margin: 8px 4px;
-    border: 0.5px solid @mauve;
-    border-radius: 4px;
-    color: @subtext1;
-    transition: all 0.2s ease-in-out;
+  padding: 0px 8px;
+  margin: 8px 4px;
+  border: 0.5px solid @tertiary;
+  border-radius: 4px;
+  color: @secondary;
+  transition: all 0.2s ease-in-out;
 }
 
 #workspaces button.empty {
-    color: @overlay0;
+  color: @outline;
 }
 
 #workspaces button.active {
-    color: #000;
-    font-weight: bold;
-    border-color: @teal;
-    background-color: @teal;
-    padding: 0px 16px;
+  color: #000;
+  font-weight: bold;
+  border-color: @primary;
+  background-color: @primary;
+  padding: 0px 16px;
 }
 
 #workspaces button.urgent {
-    background-color: @red;
-    color: @crust;
+  background-color: @error;
+  color: @surface_container_lowest;
 }
 
 /* ---------- clock ---------- */
 
 #clock {
-    color: @blue;
-    font-weight: bold;
+  color: @tertiary;
+  font-weight: bold;
 }
 
 /* ---------- pulseaudio ---------- */
 
 #pulseaudio {
-    color: @teal;
+  color: @primary;
 }
 
 #pulseaudio.muted {
-    color: @overlay0;
+  color: @outline;
 }
 
 /* ---------- cpu / memory / disk ---------- */
 
 #cpu {
-    color: @mauve;
+  color: @tertiary;
 }
 
 #memory {
-    color: @lavender;
+  color: @primary;
 }
 
 #disk {
-    color: @blue;
+  color: @tertiary;
 }
 
 /* ---------- tray ---------- */
 
 #tray {
-    padding: 0px 0px;
+  padding: 0px 0px;
 }
 
-#tray menu{
-    background-color: @mantle;
-    color: @text;
-    padding: 10px 15px;
-    border-radius: 8px;
-    margin: 20px;
+#tray menu {
+  background-color: @surface_container_low;
+  color: @on_surface;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin: 20px;
 }
 
 #tray > .passive {
-    -gtk-icon-effect: dim;
+  -gtk-icon-effect: dim;
 }
 
 #tray > .needs-attention {
-    background-color: @red;
-    border-radius: 8px;
+  background-color: @error;
+  border-radius: 8px;
 }
 
 /* Network */
 
-#custom-network{
-    color: @teal;
+#custom-network {
+  color: @primary;
 }
 
-#custom-notification{
-    color: @teal;
+#custom-notification {
+  color: @primary;
 }

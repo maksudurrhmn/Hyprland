@@ -1,100 +1,97 @@
-/* Catppuccin Mocha — waybar style
- * Clean, minimal, consistent module pills
- */
+/* Matugen Waybar Theme — Informative & Balanced */
+
 @import "colors/colors.css";
 
 * {
   all: unset;
   font-family: "JetBrainsMono Nerd Font";
   font-size: 13px;
+  min-height: 0;
 }
 
 window#waybar {
-  background-color: @background;
-  border: 1px solid @primary;
-  border-radius: 10px;
+  background-color: transparent;
+  color: @on_surface;
 }
 
-/* ------ tooltip ------ */
+window#waybar > box {
+  background-color: @background;
+  /* border: 1px solid @surface-container-high; */
+  border-radius: 14px;
+}
+
+/* Tooltips */
 
 tooltip {
-  background-color: @surface_container_low;
-  border: 1px solid @surface_container;
+  background-color: @background;
+  border: 1px solid @outline;
   border-radius: 8px;
+  padding: 6px;
 }
 
 tooltip label {
   color: @on_surface;
 }
 
-/* ---------- shared module pill ---------- */
-
-#custom-network,
-#custom-power,
-#clock,
-#pulseaudio,
-#pulseaudio#source,
-#cpu,
-#memory,
-#disk,
-#tray {
-  color: @on_surface;
-  margin: 0px 8px;
-}
-
-/* ---------- workspaces ---------- */
+/* Workspaces */
 
 #workspaces {
-  padding: 0px 10px;
-  margin: 0px 8px;
+  background-color: @surface-container-low;
+  border-radius: 9px;
+  margin: 5px 6px;
+  padding: 0 5px;
 }
 
 #workspaces button {
-  padding: 0px 8px;
-  margin: 8px 4px;
-  border: 0.5px solid @tertiary;
-  border-radius: 4px;
-  color: @secondary;
-  transition: all 0.2s ease-in-out;
+  color: @on_surface_variant;
+  padding: 0 10px;
+  margin: 5px 3px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+#workspaces button:hover {
+  background-color: @surface-container-high;
+  color: @primary;
+}
+
+#workspaces button.active {
+  background-color: @primary;
+  color: @on-primary;
+  font-weight: bold;
+  padding: 0 14px;
 }
 
 #workspaces button.empty {
   color: @outline;
 }
 
-#workspaces button.active {
-  color: #000;
-  font-weight: bold;
-  border-color: @primary;
-  background-color: @primary;
-  padding: 0px 16px;
-}
-
 #workspaces button.urgent {
   background-color: @error;
-  color: @surface_container_lowest;
+  color: @background;
 }
 
-/* ---------- clock ---------- */
+/* Active window */
 
-#clock {
-  color: @tertiary;
-  font-weight: bold;
+#window {
+  color: @on-surface-variant;
+  margin: 0 12px;
 }
 
-/* ---------- pulseaudio ---------- */
+/* System statistics */
 
-#pulseaudio {
-  color: @primary;
+#custom-cpu,
+#memory,
+#custom-gpu,
+#disk {
+  background-color: @surface-container-low;
+  color: @on_surface;
+  padding: 0 8px;
+  margin: 5px 2px;
+  border-radius: 7px;
 }
 
-#pulseaudio.muted {
-  color: @outline;
-}
-
-/* ---------- cpu / memory / disk ---------- */
-
-#cpu {
+#custom-cpu {
   color: @tertiary;
 }
 
@@ -102,22 +99,83 @@ tooltip label {
   color: @primary;
 }
 
+#custom-gpu {
+  color: @secondary;
+}
+
 #disk {
   color: @tertiary;
 }
 
-/* ---------- tray ---------- */
+/* Network, audio and Bluetooth */
+
+#custom-network,
+#pulseaudio,
+#bluetooth {
+  color: @on_surface;
+  background-color: @surface-container-low;
+  padding: 0 8px;
+  margin: 5px 2px;
+  border-radius: 7px;
+}
+
+#custom-network {
+  color: @primary;
+}
+
+#pulseaudio {
+  color: @tertiary;
+}
+
+#pulseaudio.muted {
+  color: @outline;
+}
+
+#bluetooth {
+  color: @secondary;
+}
+
+#bluetooth.disabled,
+#bluetooth.off {
+  color: @outline;
+}
+
+/* Notifications */
+
+#custom-notification {
+  color: @primary;
+  background-color: @surface-container-low;
+  padding: 0 8px;
+  margin: 5px 2px;
+  border-radius: 7px;
+}
+
+/* Clock */
+
+#clock {
+  color: @tertiary;
+  background-color: @surface-container-low;
+  font-weight: bold;
+  padding: 0 10px;
+  margin: 5px 2px;
+  border-radius: 7px;
+}
+
+/* System tray */
 
 #tray {
-  padding: 0px 0px;
+  background-color: @surface-container-low;
+  padding: 0 9px;
+  margin: 5px 3px;
+  border-radius: 7px;
 }
 
 #tray menu {
-  background-color: @surface_container_low;
+  background-color: @surface-container;
   color: @on_surface;
   padding: 10px 15px;
   border-radius: 8px;
-  margin: 20px;
+  margin: 10px;
 }
 
 #tray > .passive {
@@ -129,12 +187,16 @@ tooltip label {
   border-radius: 8px;
 }
 
-/* Network */
+/* Power */
 
-#custom-network {
-  color: @primary;
+#custom-power {
+  color: @error;
+  background-color: @surface-container-low;
+  padding: 0 12px;
+  margin: 5px 6px 5px 3px;
+  border-radius: 7px;
 }
 
-#custom-notification {
-  color: @primary;
+#custom-power:hover {
+  background-color: @surface-container-high;
 }

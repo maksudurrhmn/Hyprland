@@ -13,7 +13,7 @@
     error: {{colors.error.default.hex}};
 
     background-color: transparent;
-    text-color: @on_surface;
+    text-color: @on-surface;
     margin: 0px;
     padding: 0px;
     spacing: 0px;

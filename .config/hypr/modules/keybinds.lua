@@ -20,7 +20,6 @@ hl.bind(mainMod .. " + ALT + x", hl.dsp.exec_cmd("pkill waybar && waybar &"))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("swaync-client --toggle-panel"))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("~/.config/rofi/scripts/wallpaper.sh"))
-hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("wlogout"))
 hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("~/.config/rofi/scripts/control-center.sh"))
 
 -- Window focus

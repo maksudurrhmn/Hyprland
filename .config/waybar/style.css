@@ -33,6 +33,20 @@ tooltip label {
   color: @on_surface;
 }
 
+/* Logo */
+
+#custom-logo {
+  color: @primary;
+  background-color: @surface-container-low;
+  padding: 0 12px;
+  margin: 5px;
+  border-radius: 7px;
+}
+
+#custom-logo:hover {
+  background-color: @surface-container-high;
+}
+
 /* Workspaces */
 
 #workspaces {
@@ -156,8 +170,8 @@ tooltip label {
   color: @tertiary;
   background-color: @surface-container-low;
   font-weight: bold;
-  padding: 0 10px;
-  margin: 5px 2px;
+  padding: 0 12px;
+  margin: 5px;
   border-radius: 7px;
 }
 
@@ -185,18 +199,4 @@ tooltip label {
 #tray > .needs-attention {
   background-color: @error;
   border-radius: 8px;
-}
-
-/* Power */
-
-#custom-power {
-  color: @error;
-  background-color: @surface-container-low;
-  padding: 0 12px;
-  margin: 5px 6px 5px 3px;
-  border-radius: 7px;
-}
-
-#custom-power:hover {
-  background-color: @surface-container-high;
 }

@@ -1,11 +1,11 @@
-@define-color background #0f1416;
-@define-color on_surface #dee3e5;
-@define-color on_surface_variant #bfc8cb;
+@define-color background #101417;
+@define-color on_surface #e0e3e8;
+@define-color on_surface_variant #c1c7ce;
 
-@define-color surface_container #1b2022;
-@define-color outline #899295;
+@define-color surface_container #1c2024;
+@define-color outline #8b9198;
 
-@define-color primary #84d2e6;
-@define-color secondary #b2cbd2;
-@define-color tertiary #bfc4eb;
+@define-color primary #95cdf7;
+@define-color secondary #b7c9d9;
+@define-color tertiary #cfc0e8;
 @define-color error #ffb4ab;

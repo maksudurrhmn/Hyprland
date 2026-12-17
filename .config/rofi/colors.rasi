@@ -1,15 +1,15 @@
 * {
-    background: #0f1416;
-    on-surface: #dee3e5;
-    on-surface-variant: #bfc8cb;
+    background: #0f1417;
+    on-surface: #dee3e6;
+    on-surface-variant: #c0c8cc;
 
-    surface-container-low: #171c1e;
-    surface-container: #1b2022;
+    surface-container-low: #171c1f;
+    surface-container: #1b2023;
     surface-container-high: #252b2d;
 
-    primary: #84d2e6;
-    secondary: #b2cbd2;
-    tertiary: #bfc4eb;
-    outline: #899295;
+    primary: #89d0ed;
+    secondary: #b3cad5;
+    tertiary: #c4c3eb;
+    outline: #8a9296;
     error: #ffb4ab;
 }

@@ -4,15 +4,15 @@
   all: unset;
   font-family: "JetBrainsMono Nerd Font";
   font-size: 14px;
-  color: @text;
+  color: @on_surface;
 }
 
 /* ---------- control center panel ---------- */
 
 .control-center {
   background-color: @background;
-  border: 1px solid @primary;
-  border-radius: 8px;
+  border: 2px solid @primary;
+  border-radius: 16px;
   padding: 12px;
 }
 
@@ -59,13 +59,15 @@
 
 .close-button:hover {
   background-color: @error;
+  color: @background;
 }
 
-/* Label */
+/* ---------- label ---------- */
 
 .widget-label {
   padding: 4px 8px;
 }
+
 .widget-label label {
   font-size: 17px;
   font-weight: bold;
@@ -93,12 +95,20 @@
   font-size: 12px;
 }
 
+.widget-title button:hover {
+  background-color: @primary;
+}
+
+.widget-title button:hover label {
+  color: @background;
+}
+
 /* ---------- do not disturb ---------- */
 
 .widget-dnd {
   background-color: @surface_container;
   border-radius: 10px;
-  padding: 8px 8px;
+  padding: 8px;
   margin-bottom: 9px;
   margin-right: 10px;
   margin-left: 10px;
@@ -109,7 +119,10 @@
   border-radius: 10px;
   min-width: 38px;
   min-height: 20px;
-  cursor: pointer;
+}
+
+.widget-dnd > switch:hover {
+  background-color: @primary;
 }
 
 .widget-dnd > switch:checked {
@@ -139,8 +152,6 @@
   max-height: 130px;
 }
 
-/* text overlay sitting on top of the album art — needs a solid
-   backing or it's unreadable against bright artwork */
 .mpris-overlay {
   background-color: alpha(@background, 0.75);
   border-radius: 0 0 10px 10px;
@@ -180,35 +191,52 @@
   color: @background;
 }
 
-/* buttons-grid */
+/* ---------- quick settings ---------- */
 
 .widget-buttons-grid {
-  font-size: 12px;
-  padding: 5px;
+  padding: 4px 6px 8px;
 }
+
+.widget-buttons-grid > flowbox {
+  column-spacing: 8px;
+  row-spacing: 8px;
+}
+
 .widget-buttons-grid > flowbox > flowboxchild > button {
-  margin: 4px;
-  padding: 5px 30px;
-  border-radius: 16px;
-  background: @surface_container;
+  background-color: @surface_container;
+  border: 1px solid @outline;
+  border-radius: 12px;
+  min-height: 42px;
+  padding: 6px 12px;
+  margin: 2px;
   transition: background-color 0.15s ease-in-out;
 }
 
 .widget-buttons-grid > flowbox > flowboxchild > button:hover {
-  background: @primary;
+  background-color: @primary;
 }
 
 .widget-buttons-grid > flowbox > flowboxchild > button:checked {
-  background: @tertiary;
+  background-color: @tertiary;
 }
 
 .widget-buttons-grid label {
-  font-size: 14px;
-  transition: all 0.15s ease-in-out;
+  font-size: 13px;
+  color: @on_surface;
 }
-.widget-buttons-grid > flowbox > flowboxchild > button:hover label {
+
+.widget-buttons-grid > flowbox > flowboxchild > button:hover label,
+.widget-buttons-grid > flowbox > flowboxchild > button:checked label {
   color: @background;
 }
-.widget-buttons-grid > flowbox > flowboxchild > button:checked label {
+
+/* ---------- general button hover ---------- */
+
+button:hover {
+  background-color: @primary;
+}
+
+button:hover label,
+button:hover image {
   color: @background;
 }

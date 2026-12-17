@@ -1,6 +1,6 @@
 /* Matugen Waybar Theme — Informative & Balanced */
 
-@import "colors/colors.css";
+@import "colors.css";
 
 * {
   all: unset;
@@ -17,7 +17,7 @@ window#waybar {
 window#waybar > box {
   background-color: @background;
   /* border: 1px solid @surface-container-high; */
-  border-radius: 14px;
+  border-radius: 16px;
 }
 
 /* Tooltips */

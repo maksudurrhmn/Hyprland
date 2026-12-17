@@ -3,7 +3,7 @@
 configuration {
     modi:                       "drun,run,window";
     show-icons:                 true;
-    icon-theme:                 "Catppuccin-Dark";
+    icon-theme:                 "Cachyos-dots";
     display-drun:               " Apps";
     display-run:                " Run";
     display-window:             " Window";
@@ -24,12 +24,12 @@ configuration {
 }
 
 window {
-    location:    center;
+    location:    north;
     width:       600px;
     background-color: @background;
-    border:      2px;
-    border-color: @tertiary;
-    border-radius: 16px;
+    border:      2px 2px 2px 2px;
+    border-color: @primary;
+    border-radius: 0px 0px 16px 16px;
     padding:     8px;
 }
 
@@ -48,7 +48,7 @@ inputbar {
 }
 
 prompt {
-    text-color: @tertiary;
+    text-color: @primary;
     font:       "JetBrainsMono Nerd Font Bold 11";
 }
 
@@ -81,7 +81,7 @@ element selected.normal {
     background-color: @surface-container;
     text-color:        @primary;
     border:             0px 0px 0px 3px;
-    border-color:       @tertiary;
+    border-color:       @primary;
 }
 
 element alternate.normal {

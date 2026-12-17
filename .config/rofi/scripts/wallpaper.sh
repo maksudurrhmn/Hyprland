@@ -19,7 +19,7 @@ SELECTED=$(
         -dmenu \
         -i \
         -show-icons \
-        -theme ~/.config/rofi/themes/wallpaper.rasi \
+        -theme ~/.config/rofi/wallpaper.rasi \
         -p "  "
 )
 
